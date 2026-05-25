@@ -1,0 +1,110 @@
+{
+  "burnout": [
+    {
+      "question": "How do you currently manage your workload when you feel overwhelmed?",
+      "answer": "I prioritize tasks by urgency and importance, communicate with my manager about capacity, and take short breaks every 90 minutes to recover mentally. I also try to push back on non-essential requests when I am at full capacity.",
+      "quality": "on_point"
+    },
+    {
+      "question": "How do you currently manage your workload when you feel overwhelmed?",
+      "answer": "I usually go for a walk or watch TV after work to decompress. I also like cooking as a way to relax on weekends.",
+      "quality": "not_on_point"
+    },
+    {
+      "question": "Have you ever experienced signs of burnout? What did it feel like?",
+      "answer": "Yes, last year I hit a wall. I was exhausted even after sleeping, emotionally detached from my projects, and my productivity dropped noticeably. It took a few weeks of reduced hours to start recovering.",
+      "quality": "on_point"
+    },
+    {
+      "question": "Have you ever experienced signs of burnout? What did it feel like?",
+      "answer": "There were times I felt really tired and didn't want to go to work, but I'm not sure if that counts as burnout or just a bad week.",
+      "quality": "partly_on_point"
+    },
+    {
+      "question": "What boundaries do you set to protect your personal time from work?",
+      "answer": "I don't really set boundaries. If there's work to do I just do it whenever.",
+      "quality": "not_on_point"
+    }
+  ],
+  "remote_work": [
+    {
+      "question": "What challenges have you faced working remotely?",
+      "answer": "The biggest challenge is the lack of spontaneous communication. In the office you can tap someone on the shoulder, but remotely everything requires scheduling. I also find it hard to switch off at the end of the day because the workspace is always visible.",
+      "quality": "on_point"
+    },
+    {
+      "question": "What challenges have you faced working remotely?",
+      "answer": "I mostly work from cafes when remote. The internet can sometimes be slow and the seats are not always comfortable.",
+      "quality": "not_on_point"
+    },
+    {
+      "question": "How do you maintain work-life balance when working from home?",
+      "answer": "I have a dedicated room as my workspace, I follow strict start and end times, and I physically shut my laptop to signal the end of the workday. I also have a rule not to check emails after 7pm.",
+      "quality": "on_point"
+    },
+    {
+      "question": "How do you maintain work-life balance when working from home?",
+      "answer": "I try to stop working by 6pm but it does not always work. Sometimes I end up checking Slack late at night when I remember something.",
+      "quality": "partly_on_point"
+    },
+    {
+      "question": "How do you stay connected with your team when working remotely?",
+      "answer": "We use Slack for daily communication and have a weekly team call. Sometimes we do informal video chats just to catch up.",
+      "quality": "partly_on_point"
+    }
+  ],
+  "task_management": [
+    {
+      "question": "What tools or methods do you use to manage your tasks?",
+      "answer": "I use Notion to maintain a personal task board with priority labels and due dates. Each morning I review my backlog and pick three top tasks to focus on. I also use time blocking to protect deep work hours from meetings.",
+      "quality": "on_point"
+    },
+    {
+      "question": "What tools or methods do you use to manage your tasks?",
+      "answer": "I have a good memory so I mostly keep things in my head. I tried apps before but I never really stuck with them.",
+      "quality": "not_on_point"
+    },
+    {
+      "question": "How do you handle situations where you have too many tasks and not enough time?",
+      "answer": "I assess urgency versus importance first, then communicate early with stakeholders about what can be delayed or deprioritized. I also look for tasks I can delegate to others on my team.",
+      "quality": "on_point"
+    },
+    {
+      "question": "How do you handle situations where you have too many tasks and not enough time?",
+      "answer": "I just work longer hours until everything is done. I don't like leaving things unfinished.",
+      "quality": "not_on_point"
+    },
+    {
+      "question": "How do you handle situations where you have too many tasks and not enough time?",
+      "answer": "I try to focus on what is most urgent first, but sometimes I still end up working late because there is just too much.",
+      "quality": "partly_on_point"
+    }
+  ],
+  "daily_workflows": [
+    {
+      "question": "Describe your typical daily work routine.",
+      "answer": "I start with a 15-minute planning session each morning to review priorities. I block 9 to 11am for deep focused work with no meetings. Afternoons are reserved for meetings and collaborative tasks. I end the day with a quick review of what got done and update my task list for tomorrow.",
+      "quality": "on_point"
+    },
+    {
+      "question": "Describe your typical daily work routine.",
+      "answer": "It depends on the day honestly. I just do whatever comes up and try to get through everything by end of day.",
+      "quality": "not_on_point"
+    },
+    {
+      "question": "How do you handle interruptions and distractions during your workday?",
+      "answer": "I use app blockers during focus sessions and keep my phone on silent. I also batch message-checking into two fixed windows per day instead of responding to everything as it arrives.",
+      "quality": "on_point"
+    },
+    {
+      "question": "How do you handle interruptions and distractions during your workday?",
+      "answer": "Notifications are the main issue for me. I sometimes put my phone in another room but I don't do it consistently.",
+      "quality": "partly_on_point"
+    },
+    {
+      "question": "Do you use any specific techniques like time blocking or the Pomodoro method?",
+      "answer": "I tried Pomodoro once but the 25-minute blocks felt too short for the kind of work I do. I prefer longer uninterrupted sessions of about 90 minutes.",
+      "quality": "partly_on_point"
+    }
+  ]
+}

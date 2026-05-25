@@ -1,0 +1,37 @@
+# Git
+.git/
+.gitignore
+
+# Environment — injected at runtime, never baked into the image
+.env
+.env.*
+
+# Python artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# MLflow runtime artifacts — mounted as volumes in docker-compose
+mlruns/
+mlflow.db
+
+# Dev-only directories
+tests/
+demo_data/
+
+# Docs
+README.md
+*.md

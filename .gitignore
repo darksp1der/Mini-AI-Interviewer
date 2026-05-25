@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Runtime / OS
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,47 @@
+[project]
+name = "mini-ai-interviewer"
+version = "0.1.0"
+description = "Multi-agent AI system for structured interviews"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "pydantic-ai~=1.84",
+    "streamlit",
+    "python-dotenv",
+    "anthropic>=0.103.1",
+    "ipykernel>=7.2.0",
+    "mlflow[genai]>=3.12",
+    "pyjwt>=2.12.1",
+    "pydantic-ai-slim[anthropic]>=1.100.0",
+    "redis>=7.4.0",
+    "redis-cli>=1.0.1",
+    "vaderSentiment>=3.3.2",
+    "yake>=0.4.8",
+    "voyageai>=0.3.0",
+    "plotly>=5.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.14",
+    "pytest",
+    "pre-commit",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
