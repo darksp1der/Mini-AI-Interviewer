@@ -239,4 +239,4 @@ GitHub Actions runs on every push and pull request:
 | Docker build | push / PR | Builds image (no push) |
 | Docker push | push to `main` | Builds and pushes to GHCR |
 
-The image is published to `ghcr.io/darksp1der/mini-ai-interviewer`.
+The image is published to `ghcr.io/darksp1der/mini-ai-interviewer` (GHCR requires lowercase).
