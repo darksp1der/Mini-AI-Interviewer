@@ -42,7 +42,7 @@ A multi-agent AI system that generates structured interview questions, conducts 
 ### 1. Clone and configure
 
 ```bash
-git clone https://github.com/your-username/mini-ai-interviewer.git
+git clone https://github.com/darksp1der/Mini-AI-Interviewer.git
 cd mini-ai-interviewer
 ```
 
@@ -56,7 +56,6 @@ Edit `.env`:
 
 ```env
 ANTHROPIC_API_KEY=sk-ant-...
-VOYAGE_API_KEY=pa-...
 SECRET=<random 64-char hex string>
 ```
 
@@ -240,4 +239,4 @@ GitHub Actions runs on every push and pull request:
 | Docker build | push / PR | Builds image (no push) |
 | Docker push | push to `main` | Builds and pushes to GHCR |
 
-The image is published to `ghcr.io/<your-username>/mini-ai-interviewer`.
+The image is published to `ghcr.io/darksp1der/mini-ai-interviewer`.
