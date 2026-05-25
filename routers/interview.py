@@ -95,9 +95,7 @@ async def interview_chat(token: str, topic: str, message: str):
         followup_count = 0
         if current_q >= total:
             return await _finish(None, closing_msg)
-        formatted = (
-            f"**Question {current_q + 1} of {total}:**\n{questions[current_q]}"
-        )
+        formatted = f"**Question {current_q + 1} of {total}:**\n{questions[current_q]}"
         await save_interview_state(session_id, current_q, followup_count)
         await append_message(session_id, "assistant", formatted)
         return {"message": formatted, "done": False}
@@ -124,9 +122,7 @@ async def interview_chat(token: str, topic: str, message: str):
         followup_count = 0
         if current_q >= total:
             return await _finish(message, closing_msg)
-        formatted = (
-            f"**Question {current_q + 1} of {total}:**\n{questions[current_q]}"
-        )
+        formatted = f"**Question {current_q + 1} of {total}:**\n{questions[current_q]}"
         await save_interview_state(session_id, current_q, followup_count)
 
     await append_message(session_id, "user", message)

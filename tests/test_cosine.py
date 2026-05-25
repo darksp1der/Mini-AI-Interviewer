@@ -19,9 +19,7 @@ def test_opposite_vectors():
 
 
 def test_45_degree_angle():
-    assert cosine_similarity([1.0, 1.0], [1.0, 0.0]) == pytest.approx(
-        math.sqrt(2) / 2
-    )
+    assert cosine_similarity([1.0, 1.0], [1.0, 0.0]) == pytest.approx(math.sqrt(2) / 2)
 
 
 def test_scaling_does_not_affect_result():

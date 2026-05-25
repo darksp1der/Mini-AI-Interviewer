@@ -19,18 +19,22 @@ def patch_secret(monkeypatch):
 
 
 def test_valid_token():
-    token = _make_token({
-        "session_id": "abc-123",
-        "exp": datetime.datetime.now(datetime.UTC) + datetime.timedelta(hours=1),
-    })
+    token = _make_token(
+        {
+            "session_id": "abc-123",
+            "exp": datetime.datetime.now(datetime.UTC) + datetime.timedelta(hours=1),
+        }
+    )
     assert decode_token(token)["session_id"] == "abc-123"
 
 
 def test_expired_token():
-    token = _make_token({
-        "session_id": "abc-123",
-        "exp": datetime.datetime.now(datetime.UTC) - datetime.timedelta(hours=1),
-    })
+    token = _make_token(
+        {
+            "session_id": "abc-123",
+            "exp": datetime.datetime.now(datetime.UTC) - datetime.timedelta(hours=1),
+        }
+    )
     with pytest.raises(HTTPException) as exc_info:
         decode_token(token)
     assert exc_info.value.status_code == 401

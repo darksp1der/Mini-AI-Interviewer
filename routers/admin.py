@@ -20,8 +20,7 @@ router = APIRouter()
 async def topics():
     path = Path(os.getenv("DATA_DIR", "")) / "context"
     return {
-        f.name.split(".")[0].replace("_", " "): f.name
-        for f in sorted(path.iterdir())
+        f.name.split(".")[0].replace("_", " "): f.name for f in sorted(path.iterdir())
     }
 
 
