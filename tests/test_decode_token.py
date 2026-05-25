@@ -44,7 +44,8 @@ def test_invalid_token():
 
 
 def test_wrong_secret():
-    token = _make_token({"session_id": "abc-123"}, secret="wrong-secret-key-long-enough-32b")
+    wrong = "wrong-secret-key-long-enough-32b"
+    token = _make_token({"session_id": "abc-123"}, secret=wrong)
     with pytest.raises(HTTPException) as exc_info:
         decode_token(token)
     assert exc_info.value.status_code == 401

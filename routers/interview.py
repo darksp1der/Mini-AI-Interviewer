@@ -116,7 +116,8 @@ async def interview_chat(token: str, topic: str, message: str):
 
     if msg.action == "followup" and followup_count < 2:
         followup_count += 1
-        formatted = f"**Follow-up {followup_count} of 2:**\n{_strip_labels(msg.content)}"
+        content = _strip_labels(msg.content)
+        formatted = f"**Follow-up {followup_count} of 2:**\n{content}"
         await save_interview_state(session_id, current_q, followup_count)
     else:
         current_q += 1

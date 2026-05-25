@@ -1,0 +1,9 @@
+Task management refers to the process of organizing, prioritizing, and tracking work to improve productivity and efficiency. It is commonly used in both personal productivity and team environments.
+
+Modern task management often relies on digital tools such as Trello, Asana, Jira, or Notion. These tools help users break down work into smaller tasks, assign priorities, set deadlines, and visualize progress.
+
+Key principles include prioritization (focusing on high-impact tasks), decomposition (breaking large tasks into smaller steps), and time management (allocating realistic time for completion).
+
+Challenges in task management include task overload, poor prioritization, lack of clear goals, and constant context switching. Many people also struggle with maintaining consistency over time.
+
+Effective task management improves productivity, reduces stress, and increases clarity in both individual and team workflows.
